@@ -6,12 +6,6 @@
 
 ---
 
-## 🎬 Vídeo de Demonstração
-
-📹 [Link do YouTube — não listado](#) ← *substituir pelo link real*
-
----
-
 ## 🖥️ Ambiente Utilizado
 
 | VM | Sistema | IP | Papel |
