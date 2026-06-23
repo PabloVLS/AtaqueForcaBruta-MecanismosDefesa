@@ -1,0 +1,18 @@
+# /var/log/auth.log — VM Vítima durante a FASE DE ATAQUE (sem defesas ativas)
+# Gerado em: 2026-06-22 14:03:00
+
+Jun 22 14:03:01 ubuntu-lab sshd[1421]: Failed password for labuser from 192.168.56.100 port 54312 ssh2
+Jun 22 14:03:02 ubuntu-lab sshd[1422]: Failed password for labuser from 192.168.56.100 port 54313 ssh2
+Jun 22 14:03:02 ubuntu-lab sshd[1423]: Failed password for labuser from 192.168.56.100 port 54314 ssh2
+Jun 22 14:03:03 ubuntu-lab sshd[1424]: Failed password for labuser from 192.168.56.100 port 54315 ssh2
+Jun 22 14:03:03 ubuntu-lab sshd[1425]: Failed password for labuser from 192.168.56.100 port 54316 ssh2
+Jun 22 14:03:04 ubuntu-lab sshd[1426]: Failed password for labuser from 192.168.56.100 port 54317 ssh2
+Jun 22 14:03:04 ubuntu-lab sshd[1427]: Failed password for labuser from 192.168.56.100 port 54318 ssh2
+Jun 22 14:03:05 ubuntu-lab sshd[1428]: Failed password for labuser from 192.168.56.100 port 54319 ssh2
+Jun 22 14:03:05 ubuntu-lab sshd[1429]: Failed password for labuser from 192.168.56.100 port 54320 ssh2
+Jun 22 14:03:06 ubuntu-lab sshd[1430]: Failed password for labuser from 192.168.56.100 port 54321 ssh2
+Jun 22 14:03:07 ubuntu-lab sshd[1431]: Failed password for labuser from 192.168.56.100 port 54322 ssh2
+Jun 22 14:03:08 ubuntu-lab sshd[1432]: Failed password for labuser from 192.168.56.100 port 54323 ssh2
+Jun 22 14:03:08 ubuntu-lab sshd[1433]: Accepted password for labuser from 192.168.56.100 port 54324 ssh2
+Jun 22 14:03:08 ubuntu-lab sshd[1433]: pam_unix(sshd:session): session opened for user labuser by (uid=0)
+# ^^^^^ ATAQUE BEM-SUCEDIDO: senha "senha123" encontrada após 13 tentativas
